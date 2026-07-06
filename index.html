@@ -4,17 +4,25 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@700&display=swap" rel="stylesheet">   
     <title>iTask Manager</title>
 </head>
 <body>
 
     <div class="formulario">
-        <h2 class="titulo-formulario">NOVA TAREFA</h2>
+       <div class="coluna-esquerda">
+        <h1 class="titulo-formulario">NOVA TAREFA</h1>
     <input type="text" id="titulo-tarefa" placeholder="digite seu titulo aqui">
     <textarea name="descricao" id="descricao-tarefa"  placeholder="coloque uma descricao(opcional)" > </textarea>
-<button id="btn-adicionar" class="button">adicionar tarefa</button>
-   
 
+    <div class="container-formulario"><button id="btn-adicionar" class="button">adicionar tarefa</button></div>
+   </div>
+    <div class="manual-direita"> 
+        <h3 class="titulo-manual">COMO FUNCIONA?</h3>
+        <p>1. Digite o título da tarefa no campo dedicado.</p>
+        <p>2. (Opcional) Adicione uma descrição para a tarefa desejada.</p>
+        <p>3. Clique no botão "adicionar tarefa" para salvá-la no Minhas Tarefas.</p>
+    </div>
     </div>
 
     <div class="quadro-tarefa">
